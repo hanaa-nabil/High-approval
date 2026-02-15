@@ -1,0 +1,6 @@
+@HireQuestVR_HostAddress = http://localhost:5085
+
+GET {{HireQuestVR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

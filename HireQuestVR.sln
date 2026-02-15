@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HireQuestVR.API", "HireQuestVR\HireQuestVR.API.csproj", "{01771B60-8327-4E24-AD32-E098BEBE2AEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HireQuestVR.Domain", "HireQuestVR.Domain\HireQuestVR.Domain.csproj", "{01AEA2B2-E136-465E-A500-F4770D882133}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HireQuestVR.Application", "HireQuestVR.Application\HireQuestVR.Application.csproj", "{8846443A-1A8A-4D1A-B6EC-92DFC14D69A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HireQuestVR.Infrastructure", "HireQuestVR.Infrastructure\HireQuestVR.Infrastructure.csproj", "{7D554681-442F-47ED-B17B-B590FD76E71E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01771B60-8327-4E24-AD32-E098BEBE2AEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01771B60-8327-4E24-AD32-E098BEBE2AEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01771B60-8327-4E24-AD32-E098BEBE2AEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01771B60-8327-4E24-AD32-E098BEBE2AEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01AEA2B2-E136-465E-A500-F4770D882133}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01AEA2B2-E136-465E-A500-F4770D882133}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01AEA2B2-E136-465E-A500-F4770D882133}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01AEA2B2-E136-465E-A500-F4770D882133}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8846443A-1A8A-4D1A-B6EC-92DFC14D69A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8846443A-1A8A-4D1A-B6EC-92DFC14D69A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8846443A-1A8A-4D1A-B6EC-92DFC14D69A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8846443A-1A8A-4D1A-B6EC-92DFC14D69A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D554681-442F-47ED-B17B-B590FD76E71E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D554681-442F-47ED-B17B-B590FD76E71E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D554681-442F-47ED-B17B-B590FD76E71E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D554681-442F-47ED-B17B-B590FD76E71E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F22FDB40-A934-4326-A6DA-0F1208392C40}
+	EndGlobalSection
+EndGlobal
